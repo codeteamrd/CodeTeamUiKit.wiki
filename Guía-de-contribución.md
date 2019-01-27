@@ -8,4 +8,6 @@ Como todo lo que lleva un proceso de construcción, la primera tarea siempre ser
 
 Nuestra filosofía se basa en la siguiente frase...
 
-* ###  Infórmate del proceso de desarrollo 
+* ###  Utiliza nuestro tablero en trello
+
+><a href="https://trello.com/b/J5VJf0nR/codeteamuikit">Trello</a>
